@@ -38,9 +38,9 @@ let
       path = "/home/${user}/Pictures/shared-pictures";
       devices = laptops;
     };
-    "vas43-ryr7l" = {
-      label = "Shared Videos";
-      path = "/home/${user}/Videos/shared-videos";
+    "videos" = {
+      label = "Videos";
+      path = "/home/${user}/Videos";
       devices = laptops;
     };
   };
