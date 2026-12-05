@@ -18,19 +18,19 @@ let
       path = "/home/${user}/Documents/calibre-library";
       devices = laptops;
     };
-    "tncee-nnpyf" = {
-      label = "Claude working directory";
-      path = "/home/${user}/Documents/claude-work";
-      devices = laptops;
-    };
+    # "tncee-nnpyf" = {
+    #   label = "Claude working directory";
+    #   path = "/home/${user}/Documents/claude-work";
+    #   devices = laptops;
+    # };
     "mihyn-ggmuw" = {
       label = "Shared Docs";
       path = "/home/${user}/Documents/shared-documents";
       devices = laptops ++ phones;
     };
-    "prz5n-egjgc" = {
-      label = "Shared Music";
-      path = "/home/${user}/Music/shared-music";
+    "music" = {
+      label = "Music";
+      path = "/home/${user}/Music";
       devices = laptops ++ phones;
     };
     "ewwca-actnr" = {
