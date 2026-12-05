@@ -18,11 +18,6 @@ let
       path = "/home/${user}/Documents/calibre-library";
       devices = laptops;
     };
-    # "tncee-nnpyf" = {
-    #   label = "Claude working directory";
-    #   path = "/home/${user}/Documents/claude-work";
-    #   devices = laptops;
-    # };
     "mihyn-ggmuw" = {
       label = "Shared Docs";
       path = "/home/${user}/Documents/shared-documents";
@@ -33,9 +28,9 @@ let
       path = "/home/${user}/Music";
       devices = laptops ++ phones;
     };
-    "ewwca-actnr" = {
-      label = "Shared Pics";
-      path = "/home/${user}/Pictures/shared-pictures";
+    "pictures" = {
+      label = "Pictures";
+      path = "/home/${user}/Pictures";
       devices = laptops;
     };
     "videos" = {
