@@ -6,3 +6,7 @@
 
 # Language Server Protocol
 .lsp/
+
+# Personal project-specific preferences
+# https://code.claude.com/docs/en/memory#choose-where-to-put-claude-md-files
+CLAUDE.local.md
