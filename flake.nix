@@ -53,6 +53,7 @@
         "1password"
         "1password-cli"
         "1password-gui"
+        "antigravity-ide"
         "brother-udev-rule-type1"
         "brscan4"
         "brscan4-etc-files"
