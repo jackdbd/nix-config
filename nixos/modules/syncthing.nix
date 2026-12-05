@@ -13,6 +13,11 @@ let
   ];
   phones = [ "Moto G55 5G" ];
   rawFolders = {
+    "assets" = {
+      label = "Assets";
+      path = "/home/${user}/assets";
+      devices = laptops;
+    };
     "documents" = {
       label = "Documents";
       path = "/home/${user}/Documents";
