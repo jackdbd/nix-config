@@ -13,15 +13,10 @@ let
   ];
   phones = [ "Moto G55 5G" ];
   rawFolders = {
-    "ipxyn-ow6d6" = {
-      label = "Calibre Library";
-      path = "/home/${user}/Documents/calibre-library";
+    "documents" = {
+      label = "Documents";
+      path = "/home/${user}/Documents";
       devices = laptops;
-    };
-    "mihyn-ggmuw" = {
-      label = "Shared Docs";
-      path = "/home/${user}/Documents/shared-documents";
-      devices = laptops ++ phones;
     };
     "music" = {
       label = "Music";
